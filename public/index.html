@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173c32">
+  <title>CafeConnect | Campus cafeteria</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="wordmark" href="#menu" aria-label="CafeConnect home"><span aria-hidden="true">C</span>CafeConnect</a>
+      <nav aria-label="Main navigation">
+        <a data-page="menu" href="#menu">Menu</a>
+        <a data-page="track" href="#track">Track order</a>
+        <a data-page="lost" href="#lost">Lost &amp; found</a>
+        <a data-page="workspace" href="#workspace">Staff &amp; admin</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section id="menu" data-view="menu" aria-labelledby="menu-title">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Campus cafeteria</p>
+          <h1 id="menu-title">Order ahead</h1>
+          <p>Pick your food, pay at the counter, and collect it when your order is ready.</p>
+        </div>
+        <a class="hero-link" href="#track">Already ordered? <strong>Track order &rarr;</strong></a>
+      </div>
+      <div class="menu-layout">
+        <div>
+          <div class="section-head">
+            <h2>Menu</h2>
+            <div id="categories" class="filters" aria-label="Menu categories"></div>
+          </div>
+          <div id="menu-items" class="item-grid"></div>
+        </div>
+        <aside class="panel cart" aria-labelledby="cart-title">
+          <h2 id="cart-title">Your order</h2>
+          <div id="cart-lines"></div>
+          <div id="cart-footer" hidden>
+            <p class="total"><span>Total</span><strong id="cart-total"></strong></p>
+            <p class="muted">Cash at the counter</p>
+            <button type="button" id="confirm-order" class="primary full">Confirm order</button>
+          </div>
+          <p class="notice" id="order-notice" role="status" hidden></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="track" data-view="track" aria-labelledby="track-title" hidden>
+      <div class="page-head"><h1 id="track-title">Track your order</h1><p>Enter the tracking code from your order confirmation.</p></div>
+      <form id="tracking-form" class="panel compact">
+        <label>Tracking code<input name="code" required placeholder="CC-…" maxlength="23" autocapitalize="characters" spellcheck="false"></label>
+        <button class="primary">Check status</button>
+        <p class="notice" id="track-notice" role="status" hidden></p>
+      </form>
+      <article id="tracking-result" class="panel tracking-card" aria-live="polite" hidden></article>
+    </section>
+
+    <section id="lost" data-view="lost" aria-labelledby="lost-title" hidden>
+      <div class="page-head"><h1 id="lost-title">Lost &amp; found</h1><p>Report an item lost or found in the cafeteria. For returns, speak with staff at the counter.</p></div>
+      <div class="split">
+        <div>
+          <div class="section-head"><h2>Open reports</h2><button type="button" id="refresh-reports" class="quiet small">Refresh</button></div>
+          <div id="report-list" class="record-list"></div>
+        </div>
+        <form id="report-form" class="panel">
+          <h2>Report an item</h2>
+          <label>Report type<select name="kind"><option>Lost</option><option>Found</option></select></label>
+          <label>Item name<input name="title" required maxlength="80"></label>
+          <label>Where in the cafeteria?<input name="location" required maxlength="80"></label>
+          <label>Description<textarea name="description" required maxlength="240" rows="3" aria-describedby="report-hint"></textarea></label>
+          <p id="report-hint" class="muted">Leave personal contact details out of your report.</p>
+          <button class="primary">Post report</button>
+          <p class="notice" id="report-notice" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="workspace" data-view="workspace" aria-labelledby="workspace-title" hidden>
+      <div class="page-head"><h1 id="workspace-title">Staff &amp; admin</h1></div>
+      <form id="login-form" class="panel compact">
+        <h2>Sign in</h2>
+        <label>Role<select name="role"><option value="staff">Cafeteria staff</option><option value="admin">Administrator</option></select></label>
+        <label>Password<input name="password" type="password" required maxlength="256" autocomplete="current-password"></label>
+        <button class="primary">Sign in</button>
+        <p class="notice" id="login-notice" role="status" hidden></p>
+      </form>
+      <div id="dashboard" hidden>
+        <div class="section-head dashboard-head">
+          <h2 id="dashboard-title"></h2>
+          <div class="actions">
+            <button id="refresh-dashboard" class="quiet" type="button">Refresh</button>
+            <button id="logout" class="quiet" type="button">Sign out</button>
+          </div>
+        </div>
+        <p class="notice" id="dashboard-notice" role="status" hidden></p>
+        <div id="dashboard-content"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="shell site-footer">CafeConnect <span>·</span> Campus cafeteria</footer>
+</body>
+</html>
