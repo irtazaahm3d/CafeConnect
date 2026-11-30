@@ -1,0 +1,82 @@
+{
+  "menu": [
+    {
+      "id": "M01",
+      "name": "Chicken Paratha Roll",
+      "description": "Grilled chicken, crunchy onion and mint chutney in a flaky paratha.",
+      "category": "Meals",
+      "price": 290,
+      "available": true
+    },
+    {
+      "id": "M02",
+      "name": "Chicken Biryani",
+      "description": "Spiced basmati rice and chicken, served with a side of raita.",
+      "category": "Meals",
+      "price": 420,
+      "available": true
+    },
+    {
+      "id": "M03",
+      "name": "Vegetable Sandwich",
+      "description": "Toasted bread with vegetables, cheese and a green chutney spread.",
+      "category": "Meals",
+      "price": 210,
+      "available": true
+    },
+    {
+      "id": "M04",
+      "name": "Aloo Samosas",
+      "description": "Two crisp pastry pockets with a spiced potato filling.",
+      "category": "Snacks",
+      "price": 120,
+      "available": true
+    },
+    {
+      "id": "M05",
+      "name": "Masala Fries",
+      "description": "Golden fries tossed with tangy masala.",
+      "category": "Snacks",
+      "price": 180,
+      "available": true
+    },
+    {
+      "id": "M06",
+      "name": "Doodh Patti",
+      "description": "Strong milk tea brewed fresh at the counter.",
+      "category": "Drinks",
+      "price": 100,
+      "available": true
+    },
+    {
+      "id": "M07",
+      "name": "Mint Lemonade",
+      "description": "Chilled lemon, fresh mint and a little fizz.",
+      "category": "Drinks",
+      "price": 160,
+      "available": true
+    }
+  ],
+  "orders": [
+    {
+      "code": "CC-E51C6C77EDD85BAE5161",
+      "requestId": "a5c8292f-73a8-441b-9aac-64977ab84738",
+      "fingerprint": "76185671fc3a7fcecf22780ea5ed0255a8ee392eb9667d5ffb0eedeae47d0b5a",
+      "items": [
+        {
+          "menuId": "M01",
+          "name": "Chicken Paratha Roll",
+          "unitPrice": 290,
+          "quantity": 1,
+          "note": ""
+        }
+      ],
+      "total": 290,
+      "status": "Completed",
+      "createdAt": "2026-11-30T18:27:32.400Z",
+      "updatedAt": "2026-11-30T18:29:23.529Z",
+      "completedAt": "2026-11-30T18:29:23.529Z"
+    }
+  ],
+  "reports": []
+}
