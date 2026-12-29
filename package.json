@@ -1,11 +1,26 @@
 {
   "name": "cafeconnect",
   "version": "1.0.0",
-  "private": true,
-  "description": "Cafeteria self-service and order management",
-  "engines": { "node": ">=18" },
+  "description": "",
   "scripts": {
-    "start": "node server.js",
-    "test": "node --test test/*.test.js"
+    "build": "node node_modules/typescript/bin/tsc --ignoreConfig --noEmit --strict --skipLibCheck --types node --module nodenext --target es2023 server.mts && node node_modules/typescript/bin/tsc",
+    "start": "node --env-file=.env server.mts",
+    "test": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "strict": true,
+    "types": ["node"],
+    "skipLibCheck": true,
+    "outDir": "public",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"]
+  },
+  "include": ["app.ts"]
+}
