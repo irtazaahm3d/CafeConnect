@@ -1,0 +1,9 @@
+.env*
+*.sqlite*
+server.mts
+*.md
+test.mjs
+account.ps1
+init.mjs
+server.ts
+

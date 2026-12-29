@@ -4,3 +4,7 @@ node_modules/
 public/app.js
 
 Credentials.txt
+
+.vercel
+.env*
+
